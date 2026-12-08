@@ -8,12 +8,11 @@ URL:
 Version: 2.5.7.9001
 Authors@R: c(
     person("Céline",    "Boisvenue", email = "celine.boisvenue@nrcan-rncan.gc.ca", role = c("aut", "cre")),
+    person("Susan",     "Murray",    email = "murray.e.susan@gmail.com",           role = c("aut")),
+    person("Camille",   "Giuliano",  email = "camsgiu@gmail.com",                  role = c("aut")),
     person("Alex M",    "Chubaty",   email = "achubaty@for-cast.ca",               role = c("aut"), comment = c(ORCID = "0000-0001-7146-8135")),
     person("Eliot",     "McIntire",  email = "eliot.mcintire@nrcan-rncan.gc.ca",   role = c("aut")),
-    person("Ian",       "Eddy",      email = "ian.eddy@nrcan-rncan.gc.ca",         role = c("ctb")),
-    person("Camille",   "Giuliano",  email = "camsgiu@gmail.com",                  role = c("ctb")),
-    person("Susan",     "Murray",    email = "murray.e.susan@gmail.com",           role = c("ctb")),
-    person("Dominique", "Caron",     email = "dominique.caron@nrcan-rncan.gc.ca",  role = c("ctb"))
+    person("Dominique", "Caron",     email = "dominique.caron@nrcan-rncan.gc.ca",  role = c("aut"))
     )
 License: GPL-3
 Depends: R (>= 4.2)
